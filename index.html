@@ -1,0 +1,242 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Flyer Test 70-79</title>
+<meta name="claude:search" content="An interactive practice workbook for Cambridge A2 Flyers Reading and Writing tests 70 to 79. Students pick a test and part, answer on the passages, submit, and read Vietnamese corrections. Dark red header, paper-like exam sheets.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+/* layout: red masthead, sticky filter strip, exam sheets, fixed score bar */
+:root{--bg:#f4f1f1;--card:#fff;--fg:#241b1d;--mute:#6e6264;--line:#e0d6d8;--red:#8b0f1a;--redfg:#fff;--accent:#8b0f1a;--soft:#fbeaec;--ok:#146c3a;--okbg:#e2f4e8;--no:#b3261e;--nobg:#fde8e6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171213;--card:#211a1c;--fg:#f0e8e9;--mute:#b3a5a8;--line:#3b3033;--red:#7a0d17;--redfg:#fff;--accent:#ff9aa2;--soft:#3a1c21;--ok:#7fd69e;--okbg:#14301f;--no:#ff9d94;--nobg:#3d1a18;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#171213;--card:#211a1c;--fg:#f0e8e9;--mute:#b3a5a8;--line:#3b3033;--red:#7a0d17;--redfg:#fff;--accent:#ff9aa2;--soft:#3a1c21;--ok:#7fd69e;--okbg:#14301f;--no:#ff9d94;--nobg:#3d1a18;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 Nunito,system-ui,sans-serif;padding-bottom:110px}
+h1,h2,h3{font-family:'Baloo 2',Nunito,sans-serif;margin:0;line-height:1.2;text-wrap:balance}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{background:var(--red);color:var(--redfg);margin-top:calc(-1*env(safe-area-inset-top,0px));padding:calc(env(safe-area-inset-top,0px) + 22px) 0 20px}
+header h1{font-size:clamp(28px,6vw,44px);font-weight:800;letter-spacing:.02em}
+header p{margin:4px 0 14px}
+header label{font-weight:700;display:block;font-size:14px}
+header input{font:inherit;width:min(360px,100%);padding:9px 12px;border-radius:8px;border:2px solid transparent;background:#fff;color:#241b1d}
+nav{background:var(--card);border-bottom:1px solid var(--line);padding:10px 0}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:4px 0}
+.row b{font-size:13px;color:var(--mute);width:40px}
+button{font:inherit;cursor:pointer}
+.chip{border:1.5px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:3px 13px;font-weight:700;font-size:14px}
+.chip[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+:focus-visible{outline:3px solid #e8a33d;outline-offset:2px}
+.opts{display:flex;gap:8px;align-items:center;font-size:14px;margin-top:6px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin:18px 0}
+section>h2{font-size:21px;color:var(--accent)}
+.sub{color:var(--mute);margin:2px 0 12px;font-size:14px}
+.bank{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:10px;border:1.5px dashed var(--line);border-radius:10px}
+.bank span{background:var(--soft);border-radius:6px;padding:1px 9px;font-weight:700;font-size:14px}
+.bank span.used{opacity:.4;text-decoration:line-through}
+.item{padding:8px 0;border-bottom:1px solid var(--line)}
+.text p{margin:0 0 10px;max-width:72ch;line-height:2.1}
+.blank{display:inline;border:0;border-bottom:2px solid var(--accent);background:var(--soft);color:var(--fg);border-radius:4px 4px 0 0;padding:0 8px;min-width:80px;font-weight:700;text-align:center;line-height:1.7}
+.num{font-size:12px;color:var(--accent);font-weight:700;margin-right:2px}
+input.blank{width:140px;max-width:100%;font-family:inherit;font-size:16px}
+.ok{background:var(--okbg)!important;border-color:var(--ok)!important;color:var(--ok)!important}
+.no{background:var(--nobg)!important;border-color:var(--no)!important;color:var(--no)!important}
+.who{font-weight:700;display:inline-block;min-width:64px;color:var(--accent)}
+.pic{display:block;margin:0 auto 12px;border-radius:10px;max-height:240px}
+.strip{display:block;width:100%;border:1px solid var(--line);border-radius:8px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.split>div{min-width:0;max-height:72vh;overflow-y:auto;padding-right:8px}
+.split .text p{line-height:1.7}
+@media (max-width:760px){.split{grid-template-columns:1fr}.split>div{max-height:none;padding:0}.split>.text{max-height:45vh;overflow-y:auto;border-bottom:2px solid var(--line)}}
+textarea{width:100%;font:inherit;min-height:130px;padding:10px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);color:var(--fg);margin-top:12px}
+.fix{margin-top:14px;border-top:2px solid var(--line);padding-top:10px}
+.fix div{padding:6px 10px;border-radius:8px;margin:5px 0;font-size:14.5px}
+.pop{position:absolute;z-index:30;background:var(--card);border:2px solid var(--accent);border-radius:10px;padding:6px;width:min(340px,calc(100vw - 24px));box-shadow:0 8px 30px #0005;max-height:320px;overflow-y:auto}
+.pop button{display:block;width:100%;text-align:left;background:none;border:0;color:var(--fg);padding:7px 10px;border-radius:6px}
+.pop button:hover,.pop button:focus-visible{background:var(--soft)}
+footer{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:3px solid var(--red);z-index:20;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.btn{background:var(--red);color:#fff;border:2px solid var(--red);border-radius:8px;padding:7px 22px;font-weight:700}
+.btn.alt{background:transparent;color:var(--accent)}
+#result{background:var(--soft);border:2px solid var(--accent)}
+</style>
+<header><div class="wrap">
+<h1>FLYER TEST 70-79</h1>
+<p>A2 Flyers Reading &amp; Writing. Em có thể làm lại bao nhiêu lần tùy thích.</p>
+<label for="name">Your name</label><input id="name" placeholder="Type your full name" autocomplete="name">
+</div></header>
+<nav><div class="wrap">
+<div class="row" id="tests"><b>Test</b></div>
+<div class="row" id="parts"><b>Part</b></div>
+<label class="opts"><input type="checkbox" id="shuf"> Shuffle answer choices each attempt</label>
+</div></nav>
+<main class="wrap" id="main"></main>
+<footer><div class="wrap"><strong id="status" aria-live="polite"></strong><span><button class="btn alt" id="redo">Làm lại</button> <button class="btn" id="submit">Submit</button></span></div></footer>
+<script src="d1.js"></script>
+<script src="d2.js"></script>
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('fly_'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('fly_'+k,JSON.stringify(v))}catch(e){}}};
+let ans=store.get('ans',{}),done=store.get('done',{}),orders=store.get('ord',{}),test=store.get('test',70),part=store.get('part',0),pop=null;
+const NAMES=['','Look and read','Conversation','Story words','Choose the words','Complete the sentences','Write one word','Picture story'];
+const norm=s=>(s||'').toLowerCase().replace(/[’‘]/g,"'").replace(/[.,!?"“”]/g,'').replace(/\s+/g,' ').trim();
+const isRight=(key,v)=>key.split('|').some(k=>norm(k)===norm(v));
+function ordered(id,list){
+  if(!$('#shuf').checked)return list;
+  let o=orders[id];
+  if(!o||o.length!==list.length){o=list.map((_,i)=>i);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}orders[id]=o;store.set('ord',orders)}
+  return o.map(i=>list[i]);
+}
+/* every graded blank on screen: {id,key,show,why,label,node} */
+let Q=[],locked=false,banks=[];
+function save(id,v){if(v)ans[id]=v;else delete ans[id];store.set('ans',ans);status()}
+function closePop(){if(pop){pop.remove();pop=null}}
+function picker(id,n,options,key,why){
+  const b=el('button','blank');b.type='button';
+  const paint=()=>{b.textContent='';b.append(el('span','num',n+'. '),ans[id]?(options.find(o=>o[0]===ans[id])||[0,'…'])[1]:'▾ chose')};
+  paint();
+  b.onclick=e=>{
+    e.stopPropagation();if(locked)return;closePop();
+    pop=el('div','pop');
+    ordered(id,options).concat([['','✕ Xóa lựa chọn']]).forEach(([v,t])=>{const o=el('button',null,t);o.type='button';o.onclick=()=>{save(id,v);paint();marks();closePop();b.focus({preventScroll:true})};pop.append(o)});
+    pop.onclick=ev=>ev.stopPropagation();
+    document.body.append(pop);
+    const r=b.getBoundingClientRect(),w=pop.offsetWidth;
+    pop.style.left=Math.max(8,Math.min(r.left+scrollX,scrollX+document.documentElement.clientWidth-w-8))+'px';
+    const h=pop.offsetHeight,below=innerHeight-r.bottom-80;
+    pop.style.top=(below<h&&r.top>h?r.top+scrollY-h-4:r.bottom+scrollY+4)+'px';
+    pop.querySelector('button').focus({preventScroll:true});
+  };
+  const show=v=>(options.find(o=>o[0]===v)||[0,v])[1];
+  Q.push({id,key,show,why,label:n,node:b,exact:true});
+  return b;
+}
+function typed(id,n,key,why){
+  const w=el('span');const i=el('input','blank');i.id=id;i.value=ans[id]||'';i.autocomplete='off';i.autocapitalize='off';i.spellcheck=false;
+  i.setAttribute('aria-label','Question '+n);i.oninput=()=>save(id,i.value.trim());
+  w.append(el('span','num',n+'. '),i);
+  Q.push({id,key,show:v=>v,why,label:n,node:i});
+  return w;
+}
+function passage(text,blank){
+  const d=el('div','text');
+  text.split('\n').forEach(line=>{const p=el('p');line.split(/\{(\d+)\}/).forEach((s,i)=>p.append(i%2?blank(+s):s));d.append(p)});
+  return d;
+}
+function bank(words,exWord,ids){
+  const d=el('div','bank');
+  words.forEach(w=>{const s=el('span',w===exWord?'used':'',w);s.dataset.w=w;d.append(s)});
+  banks.push({d,ids,exWord});return d;
+}
+function marks(){banks.forEach(b=>{const used=new Set(b.ids.map(i=>ans[i]));b.d.querySelectorAll('span').forEach(s=>s.classList.toggle('used',s.dataset.w===b.exWord||used.has(s.dataset.w)))})}
+const same=w=>[w,w];
+const R={
+1(t,s,id){
+  const d=t.p1,words=d.box.split('|'),opts=words.filter(w=>w!==d.ex[1]).map(same);
+  s.append(bank(words,d.ex[1],d.q.map((_,i)=>id+i)));
+  const e=el('div','item');e.append(el('em',null,'Example: '+d.ex[0]+' '),el('b',null,d.ex[1]));s.append(e);
+  d.q.forEach((q,i)=>{const r=el('div','item');r.append(q[0]+' ',picker(id+i,i+1,opts,q[1],q[2]));s.append(r)});
+},
+2(t,s,id){
+  const d=t.p2,opts=Object.keys(d.o).filter(k=>k!==d.ex).map(k=>[k,d.o[k]]);
+  s.append(el('p','sub',d.intro+' Bấm vào chỗ trống để chọn câu trả lời.'));
+  let n=0;const box=el('div','text');
+  d.l.forEach(l=>{const p=el('p');p.append(el('span','who',l[0]+':'),' ');
+    if(l.length===1){p.append(d.o[d.ex]+' ',el('em',null,'(Example)'))}
+    else if(l.length===2)p.append(l[1]);
+    else{p.append(picker(id+n,n+1,opts,l[1],l[2]));n++}
+    box.append(p)});
+  s.append(box);
+},
+3(t,s,id){
+  const d=t.p3,words=d.box.split('|'),opts=words.filter(w=>w!==d.ex).map(same);
+  s.append(bank(words,d.ex,d.a.map((_,i)=>id+i)));
+  s.append(passage(d.text,n=>picker(id+(n-1),n,opts,d.a[n-1][0],d.a[n-1][1])));
+  const p=el('p');p.append(el('b',null,'Choose the best name for this story: '),picker(id+'t',6,d.t[0].map(same),d.t[0][d.t[1]],d.t[2]));s.append(p);
+},
+4(t,s,id){
+  const d=t.p4;const im=el('img','pic');im.src='img/r'+t.n+'.jpg';im.alt=d.title;
+  s.append(el('h3',null,d.title),im,passage(d.text,n=>{const a=d.a[n-1],o=a[0].split('|');return picker(id+(n-1),n,o.map(same),o[a[1]],a[2])}));
+},
+5(t,s,id){
+  const d=t.p5,g=el('div','split'),left=passage(d.text,null),right=el('div');
+  left.prepend(el('h3',null,d.title));
+  d.ex.forEach(x=>right.append(el('p','sub','Example: '+x)));
+  d.q.forEach((q,i)=>{const r=el('div','item'),[a,b]=q[0].split('_');r.append(a,typed(id+i,i+14,q[1],q[2]),b);right.append(r)});
+  g.append(left,right);s.append(el('p','sub','Viết 1, 2, 3 hoặc 4 từ. Đọc bài bên trái, trả lời bên phải.'),g);
+},
+6(t,s,id){
+  const d=t.p6;s.append(el('p','sub','Viết MỘT từ vào mỗi chỗ trống.'),el('h3',null,d.title),passage(d.text,n=>typed(id+(n-1),n,d.a[n-1][0],d.a[n-1][1])));
+},
+7(t,s,id){
+  const im=el('img','strip');im.src='img/w'+t.n+'.jpg';im.alt='Three story pictures for test '+t.n;
+  const a=el('textarea');a.id=id;a.value=ans[id]||'';a.placeholder='Write about this story...';a.setAttribute('aria-label','Your story');
+  const c=el('div','sub');const count=()=>{const n=a.value.trim().split(/\s+/).filter(Boolean).length;c.textContent=n+' words'+(n>=20?' ✓':' (cần ít nhất 20 từ)')};
+  a.oninput=()=>{save(id,a.value);count()};count();
+  s.append(el('p','sub','Look at the three pictures. Write about this story. Write 20 or more words. Phần viết không tính vào điểm tự động.'),im,a,c);
+}};
+const view=()=>test+'-'+part;
+const tests=()=>T.filter(t=>!test||t.n===test);
+function render(){
+  closePop();Q=[];banks=[];locked=false;
+  const m=$('#main');m.textContent='';
+  const res=el('section');res.id='result';res.hidden=true;m.append(res);
+  const all=[];
+  tests().forEach(t=>[1,2,3,4,5,6,7].filter(p=>!part||p===part).forEach(p=>{
+    const s=el('section');s.append(el('h2',null,'Test '+t.n+' · Part '+p+': '+NAMES[p]));
+    const from=Q.length;R[p](t,s,t.n+'.'+p+'.');
+    all.push({s,qs:Q.slice(from),t,p});m.append(s)}));
+  Q.sections=all;marks();
+  if(done[view()])grade(false);
+  status();
+}
+function status(){
+  if(!Q.length){$('#status').textContent='Writing: không chấm điểm tự động';return}
+  const n=Q.filter(q=>ans[q.id]).length;
+  $('#status').textContent=locked?'Score: '+Q.filter(q=>ok(q)).length+' / '+Q.length:n+' / '+Q.length+' answered';
+}
+const ok=q=>!!ans[q.id]&&(q.exact?ans[q.id]===q.key:isRight(q.key,ans[q.id]));
+function grade(scroll){
+  closePop();locked=true;
+  Q.sections.forEach(({s,qs,t,p})=>{
+    const f=el('div','fix');
+    if(p===7){f.append(el('h3',null,'Bài viết tham khảo'),el('p',null,t.p7),el('p','sub','Tự kiểm tra: đủ 20 từ, kể đủ cả 3 tranh, đúng thì của động từ, viết hoa đầu câu và có dấu chấm.'));s.append(f);return}
+    f.append(el('h3',null,'Chữa bài: '+qs.filter(ok).length+' / '+qs.length));
+    qs.forEach(q=>{const good=ok(q);q.node.classList.add(good?'ok':'no');if(q.node.tagName==='INPUT')q.node.readOnly=true;
+      const d=el('div',good?'ok':'no');
+      const right=q.exact?q.show(q.key):q.key.split('|')[0];
+      d.append(el('b',null,(good?'✓ ':'✗ ')+q.label+'. '+right));
+      if(!good)d.append(' — em '+(ans[q.id]?'trả lời: '+q.show(ans[q.id]):'chưa trả lời'));
+      d.append(el('br'),q.why);f.append(d)});
+    s.append(f)});
+  const r=$('#result');r.textContent='';r.hidden=false;
+  const c=Q.filter(ok).length,name=$('#name').value.trim()||'Em';
+  r.append(el('h2',null,Q.length?name+': '+c+' / '+Q.length+' ('+Math.round(c/Q.length*100)+'%)':name+' đã nộp bài viết'),el('p',null,Q.length?'Xem phần chữa bài bên dưới mỗi Part, rồi bấm "Làm lại" để luyện lần nữa.':'So sánh với bài tham khảo bên dưới.'));
+  status();if(scroll)r.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+}
+function filters(){
+  const mk=(box,items,cur,set)=>{box.querySelectorAll('button').forEach(b=>b.remove());items.forEach(([v,t])=>{const b=el('button','chip',t);b.type='button';b.setAttribute('aria-pressed',v===cur);b.onclick=()=>{set(v);filters();render()};box.append(b)})};
+  mk($('#tests'),[[0,'All'],...T.map(t=>[t.n,'Test '+t.n])],test,v=>{test=v;store.set('test',v)});
+  mk($('#parts'),[[0,'All'],...[1,2,3,4,5,6,7].map(p=>[p,'PART '+p])],part,v=>{part=v;store.set('part',v)});
+}
+$('#name').value=store.get('name','');$('#name').oninput=e=>store.set('name',e.target.value);
+$('#shuf').checked=store.get('shuf',false);
+$('#shuf').onchange=e=>{store.set('shuf',e.target.checked);orders={};store.set('ord',orders)};
+$('#submit').onclick=()=>{if(locked){$('#result').scrollIntoView();return}done[view()]=1;store.set('done',done);grade(true)};
+let armed=0;
+$('#redo').onclick=e=>{
+  const b=e.target;
+  if(!armed){b.textContent='Bấm lần nữa để xóa bài';armed=setTimeout(()=>{armed=0;b.textContent='Làm lại'},3000);return}
+  clearTimeout(armed);armed=0;b.textContent='Làm lại';
+  const ids=Q.map(q=>q.id);tests().forEach(t=>{if(!part||part===7)ids.push(t.n+'.7.')});
+  ids.forEach(i=>{delete ans[i];delete orders[i]});
+  /* any submitted view that overlaps this one is reopened */
+  Object.keys(done).forEach(k=>{const[a,p]=k.split('-').map(Number);if((!a||!test||a===test)&&(!p||!part||p===part))delete done[k]});
+  store.set('ans',ans);store.set('done',done);store.set('ord',orders);render();scrollTo(0,0);
+};
+document.addEventListener('click',closePop);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePop()});
+filters();render();
+})();
+</script>
+
+</body></html>
